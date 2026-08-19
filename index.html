@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Discover Your World</title>
+
+  <link rel="icon" href="https://edulearn.org/uploads/media/default/0001/09/web-favicon.png" type="image/png">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header role="banner">
+    <h1>&#x1F30D; Discover Your World &#x1F30D;</h1>
+    <p>An interactive guide to Earth's continents and their geographical features</p>
+  </header>
+
+  <nav role="navigation" aria-label="Main Navigation">
+    <ul>
+      <li><a href="#map-section">Interactive Map</a></li>
+      <li><a href="#continents">Learn More</a></li>
+      <li><a href="#geolocation">Find My Continent</a></li>
+    </ul>
+  </nav>
+
+  <main role="main">
+    <section id="map-section">
+      <h2>World Interactive Map</h2>
+      <p>Click on any continent to learn about it!</p>
+      
+      <img src="https://upload.wikimedia.org/wikipedia/commons/8/80/World_map_-_low_resolution.svg" 
+           alt="World map showing all 7 continents" 
+           usemap="#worldmap"
+           class="world-map">
+
+      <map name="worldmap">
+        <area shape="rect" coords="386,263,451,297" href="#north-america-info" alt="North America" title="North America">
+        <area shape="rect" coords="509,301,558,358" href="#south-america-info" alt="South America" title="South America">
+        <area shape="rect" coords="391,168,505,217" href="#europe-info" alt="Europe" title="Europe">
+        <area shape="rect" coords="533,217,587,448" href="#africa-info" alt="Africa" title="Africa">
+        <area shape="rect" coords="663,163,805,306" href="#asia-info" alt="Asia" title="Asia">
+        <area shape="rect" coords="703,355,872,480" href="#australia-and-oceania-info" alt="Australia and Oceania" title="Australia and Oceania">
+        <area shape="rect" coords="350,450,900,500" href="#antarctica-info" alt="Antarctica" title="Antarctica">
+      </map>
+    </section>
+
+    <section id="continents">
+      <h2>Explore The Continents</h2>
+      <article><h3 id="north-america-info">North America</h3><p>Home to the Rocky Mountains, Great Lakes, and diverse climates.</p></article>
+      <article><h3 id="south-america-info">South America</h3><p>Home to the Amazon Rainforest, Andes Mountains, and Angel Falls.</p></article>
+      <article><h3 id="europe-info">Europe</h3><p>Home to the Alps, Mediterranean Sea, and rich cultural history.</p></article>
+      <article><h3 id="africa-info">Africa</h3><p>Home to the Sahara Desert, Nile River, and Mount Kilimanjaro.</p></article>
+      <article><h3 id="asia-info">Asia</h3><p>Home to Mount Everest, Gobi Desert, and the world's largest population.</p></article>
+      <article><h3 id="australia-and-oceania-info">Australia and Oceania</h3><p>Home to the Great Barrier Reef, Outback, and thousands of Pacific Islands.</p></article>
+      <article><h3 id="antarctica-info">Antarctica</h3><p>The coldest, windiest, and highest continent on Earth.</p></article>
+    </section>
+
+    <section id="geolocation">
+      <h2>Where Are You?</h2>
+      <p>Click the button to discover which continent you're currently on.</p>
+      <button id="geoButton" type="button">&#x1F4CD; Discover My Continent</button>
+      <p id="locationResult" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <footer role="contentinfo">
+    <p>&copy; 2026 Discover Your World | Web Development Assignment</p>
+  </footer>
+
+</body>
+</html>
